@@ -1,0 +1,22 @@
+.block{
+    width: 200px;
+    height: 200px;
+}
+.block1{
+    background-color: blanchedalmond;
+    background-image: url(../img/Без\ названия\ \(1\).jpg);
+    background-size: auto;
+    background-repeat: no-repeat;
+    background-position:top right;
+}
+
+.block2{
+    background-color: blanchedalmond;
+    background-size: auto;
+    background-repeat: no-repeat;
+background-position: bottom right;
+}
+button{
+    background-color: aqua;
+    background-size: 200px;
+}
